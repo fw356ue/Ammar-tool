@@ -1,1 +1,1 @@
-# Ammar-tool
+AMMAR_ON
